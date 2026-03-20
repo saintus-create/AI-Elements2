@@ -70,5 +70,8 @@
     "vaul": "^1.1.2",
     "vite": "catalog:",
     "zod": "catalog:"
+  },
+  "dependencies": {
+    "@vapi-ai/web": "^2.5.2"
   }
 }
