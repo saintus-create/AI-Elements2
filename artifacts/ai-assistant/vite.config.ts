@@ -31,6 +31,7 @@ export default defineConfig({
   define: {
     "import.meta.env.VITE_VAPI_PUBLIC_KEY": JSON.stringify(process.env.VAPI_PUBLIC_KEY ?? ""),
     "import.meta.env.VITE_VAPI_ASSISTANT_ID": JSON.stringify(process.env.VAPI_ASSISTANT_ID ?? ""),
+    "import.meta.env.VITE_ASSISTANT_NAME": JSON.stringify(process.env.ASSISTANT_NAME ?? "Riley"),
   },
   plugins: [
     react(),

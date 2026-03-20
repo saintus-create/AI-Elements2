@@ -4,6 +4,7 @@ import { Mic, MicOff, PhoneOff, Phone, AlertCircle } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const ENV_ASSISTANT_ID = import.meta.env.VITE_VAPI_ASSISTANT_ID as string;
+const ASSISTANT_NAME = import.meta.env.VITE_ASSISTANT_NAME as string || "Riley";
 
 function VolumeRing({ level, active }: { level: number; active: boolean }) {
   const rings = [0, 1, 2];
@@ -71,7 +72,7 @@ export default function VoiceAssistant() {
             "w-2 h-2 rounded-full",
             isActive ? "bg-emerald-400 animate-pulse" : "bg-slate-600"
           )} />
-          <span className="text-slate-400 text-sm font-medium">AI Voice Assistant</span>
+          <span className="text-slate-400 text-sm font-medium">{ASSISTANT_NAME}</span>
         </div>
         <StatusLabel status={status} />
       </div>
@@ -168,7 +169,7 @@ export default function VoiceAssistant() {
               ? "Listening…"
               : needsId
               ? "Enter your Assistant ID above to get started."
-              : "Press the button to start a conversation."}
+              : `Press the button to talk with ${ASSISTANT_NAME}.`}
           </p>
         ) : (
           <div className="flex flex-col gap-3 max-h-60 overflow-y-auto pr-1">

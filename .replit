@@ -28,3 +28,4 @@ timeoutMs = 20000
 [userenv]
 
 [userenv.shared]
+VAPI_ASSISTANT_ID = "b299720b-07b3-424a-b34e-1919b9ed03ba"
